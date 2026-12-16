@@ -57,6 +57,8 @@ skills/
 npx skills add xindoo/sumeru
 ```
 
+想先看实际交互与阶段产出再决定是否本地安装，也可以先[在浏览器直接在线试跑须弥写作](https://socialistic.ai/zh/skill/sumeru-aff499?utm_source=github&utm_medium=readme&utm_campaign=20261213-chinese-novel-gen-skill-authors&utm_content=hyperlink)（无需本地 Claude Code / OpenCode 环境或自备密钥，支持输入题材想法或上传参考书/章节草稿体验全流程）。
+
 ## 📖 快速开始
 
 ### 全流程创作（推荐）
